@@ -1,0 +1,108 @@
+
+class Main {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 11;
+        System.out.println("unary operators");
+        System.out.println(a);
+        System.out.println(b);
+        System.out.println(-a);
+        System.out.println(-b);
+        System.out.println(~a);
+        System.out.println(~b);
+        System.out.println(++a);
+        System.out.println(++b);
+        System.out.println(--a);
+        System.out.println(--b);
+        System.out.println("arithmatic operators");
+        System.out.println(a+b);
+        System.out.println(a-b);
+        System.out.println(a*b);
+        System.out.println(a/b);
+        System.out.println(a%b);
+        System.out.println("Relational operators");
+        System.out.println(a<b);
+        System.out.println(a>b);
+        System.out.println(a<=b);
+        System.out.println(a>=b);
+        System.out.println(a==b);
+        System.out.println(a!=b);
+        System.out.println("Ternary operator");
+        System.out.println((a<b)?a:b);
+        System.out.println("assignment operator");
+        System.out.println(a+=3);
+        System.out.println(b+=2);
+        System.out.println(a*=2);
+        System.out.println(b*=4);
+        System.out.println(a!=1);
+        System.out.println(b!=4);
+        System.out.println("shift operator");
+        System.out.println(a<<b);
+        System.out.println(a>>b);
+        System.out.println("Bitwise operator");
+        System.out.println(a|b);
+        System.out.println(a&b);
+        System.out.println(a^b);
+        System.out.println(~b);
+        System.out.println("logical operator");
+        System.out.println(a > b || a==b);
+        System.out.println(a > b && a==b);
+        System.out.println(!(a > b));
+        System.out.println(a<b || a ==b);
+        System.out.println(a < b && a == b);
+    
+        
+        
+    }
+}
+
+o\p;
+unary operators
+10
+11
+-10
+-11
+-11
+-12
+11
+12
+10
+11
+arithmatic operators
+21
+-1
+110
+0
+10
+Relational operators
+true
+false
+true
+false
+false
+true
+Ternary operator
+10
+assignment operator
+13
+13
+26
+52
+true
+true
+shift operator
+27262976
+0
+Bitwise operator
+62
+16
+46
+-53
+logical operator
+false
+false
+true
+true
+false
+
+=== Code Execution Successful ===
